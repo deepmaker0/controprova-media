@@ -1,3 +1,16 @@
+# Sh4ner publishing (from Dec 25 2026: native schedulers, NOT Buffer)
+
+Buffer is no longer used to publish: never refill it. All 32 entries of `queue.json` are scheduled (flags true). Plans: `ig_x_plan.json` (Instagram + X), `yt_plan.json` (YouTube), links and titles in `links_scheduled.json`.
+- YouTube Studio: max 3 a day (10:35, 14:30, 19:00), cover included. Helper: `yt_helper.js`.
+- Instagram: Meta Business Suite reels composer, "Share to: sh4ne_r", cover included, 3 a day (10:30, 14:30, 19:00). Helper: `ig_helper.js`.
+- X: studio.x.com library, same slots as Instagram.
+- file_upload takes max 3.8 MB per call: encode to about 25 MB (7 parts of 3.7 MB) and rebuild the file in the page.
+- **Always verify on the real lists at the end** (X: https://x.com/compose/post/unsent/scheduled, Meta: scheduled posts, YouTube: Content). On Dec 25 four X posts looked done but were not in the list.
+- Published links go into Deep's shared Excel: see the project doc `claude/sh4ner-link-excel-aggiornamento.md`.
+
+---
+(Old Buffer rules, kept for reference only)
+
 # Sh4ner Buffer refill queue
 
 `queue.json` = reels waiting to be published, in `prio` order (lowest first). Each entry: `url` (raw.githubusercontent video), `ig`, `x`, `yt_title`, `yt` texts, and `ig_done` / `x_done` / `yt_done` flags.
