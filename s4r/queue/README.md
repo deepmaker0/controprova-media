@@ -29,3 +29,7 @@ Buffer is no longer used to publish: never refill it. All 32 entries of `queue.j
 - After each successful post set the matching flag true, then commit and push `queue.json` (author Claude <noreply@anthropic.com>).
 - Never edit, delete or reschedule posts that are already in Buffer. If a create fails, stop and report it.
 - Brand text rule: never write BC.GAME / BCGame / bc game as text; hashtag is exactly #BCGame (already in the texts, don't rewrite them).
+
+## Notes from Dec 25 afternoon (specials)
+- Meta and X block fetch from GitHub: add a file input to the page, upload the parts (3.7 MB each) into it and join them there. For Instagram keep them in a second business.facebook.com tab that answers the BroadcastChannel `s4r` messages of `ig_helper.js`. YouTube can fetch the GitHub files directly.
+- X: studio.x.com library > Post icon > text > Schedule > day, time, Save > Done.
